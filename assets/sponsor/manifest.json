@@ -1,0 +1,185 @@
+{
+  "fighters": [
+    {
+      "id": 0,
+      "name": "Kairo",
+      "ultimate": "Sky Sever",
+      "line": "Even the heavens can be severed!",
+      "portrait": "assets/sponsor/portrait-0.webp",
+      "voice": "assets/sponsor/ultimate-0.mp3"
+    },
+    {
+      "id": 1,
+      "name": "Akari",
+      "ultimate": "Crimson Break",
+      "line": "Burn beneath my crimson flame!",
+      "portrait": "assets/sponsor/portrait-1.webp",
+      "voice": "assets/sponsor/ultimate-1.mp3"
+    },
+    {
+      "id": 27,
+      "name": "Vesper",
+      "ultimate": "Silent Verdict",
+      "line": "Your next move is already mine.",
+      "portrait": "assets/sponsor/portrait-27.webp",
+      "voice": "assets/sponsor/ultimate-27.mp3"
+    },
+    {
+      "id": 28,
+      "name": "Rook",
+      "ultimate": "Mountain Fall",
+      "line": "Even mountains fall before me!",
+      "portrait": "assets/sponsor/portrait-28.webp",
+      "voice": "assets/sponsor/ultimate-28.mp3"
+    },
+    {
+      "id": 29,
+      "name": "Nyx",
+      "ultimate": "Night Reaver",
+      "line": "You never saw me coming.",
+      "portrait": "assets/sponsor/portrait-29.webp",
+      "voice": "assets/sponsor/ultimate-29.mp3"
+    },
+    {
+      "id": 30,
+      "name": "Sol",
+      "ultimate": "Solar Horizon",
+      "line": "Meet the rising sun.",
+      "portrait": "assets/sponsor/portrait-30.webp",
+      "voice": "assets/sponsor/ultimate-30.mp3"
+    },
+    {
+      "id": 31,
+      "name": "Morrow",
+      "ultimate": "Last Bastion",
+      "line": "My oath will never break.",
+      "portrait": "assets/sponsor/portrait-31.webp",
+      "voice": "assets/sponsor/ultimate-31.mp3"
+    },
+    {
+      "id": 32,
+      "name": "Iona",
+      "ultimate": "Scarlet Spiral",
+      "line": "Dance with the scarlet wind.",
+      "portrait": "assets/sponsor/portrait-32.webp",
+      "voice": "assets/sponsor/ultimate-32.mp3"
+    },
+    {
+      "id": 33,
+      "name": "Tern",
+      "ultimate": "Glacier Shatter",
+      "line": "Freeze beneath the hammer.",
+      "portrait": "assets/sponsor/portrait-33.webp",
+      "voice": "assets/sponsor/ultimate-33.mp3"
+    },
+    {
+      "id": 34,
+      "name": "Sable",
+      "ultimate": "Eclipse Prison",
+      "line": "The void awaits.",
+      "portrait": "assets/sponsor/portrait-34.webp",
+      "voice": "assets/sponsor/ultimate-34.mp3"
+    },
+    {
+      "id": 35,
+      "name": "Bram",
+      "ultimate": "Verdant Fortress",
+      "line": "Stand against the forest.",
+      "portrait": "assets/sponsor/portrait-35.webp",
+      "voice": "assets/sponsor/ultimate-35.mp3"
+    },
+    {
+      "id": 36,
+      "name": "Cinder",
+      "ultimate": "Furnace Heart",
+      "line": "Let the furnace roar.",
+      "portrait": "assets/sponsor/portrait-36.webp",
+      "voice": "assets/sponsor/ultimate-36.mp3"
+    },
+    {
+      "id": 37,
+      "name": "Quill",
+      "ultimate": "Gale Ascension",
+      "line": "Faster than the gale.",
+      "portrait": "assets/sponsor/portrait-37.webp",
+      "voice": "assets/sponsor/ultimate-37.mp3"
+    },
+    {
+      "id": 38,
+      "name": "Lumen",
+      "ultimate": "Dawn Sanctuary",
+      "line": "Let dawn protect us.",
+      "portrait": "assets/sponsor/portrait-38.webp",
+      "voice": "assets/sponsor/ultimate-38.mp3"
+    },
+    {
+      "id": 39,
+      "name": "Astra",
+      "ultimate": "Nebula Collapse",
+      "line": "Witness the collapse of stars.",
+      "portrait": "assets/sponsor/portrait-39.webp",
+      "voice": "assets/sponsor/ultimate-39.mp3"
+    },
+    {
+      "id": 40,
+      "name": "Ryker",
+      "ultimate": "Titan Impact",
+      "line": "Feel the weight of a titan.",
+      "portrait": "assets/sponsor/portrait-40.webp",
+      "voice": "assets/sponsor/ultimate-40.mp3"
+    },
+    {
+      "id": 41,
+      "name": "Nox",
+      "ultimate": "Midnight Harvest",
+      "line": "Your fate was sealed long ago.",
+      "portrait": "assets/sponsor/portrait-41.webp",
+      "voice": "assets/sponsor/ultimate-41.mp3"
+    },
+    {
+      "id": 42,
+      "name": "Eira",
+      "ultimate": "Winter Shelter",
+      "line": "Winter will shelter us.",
+      "portrait": "assets/sponsor/portrait-42.webp",
+      "voice": "assets/sponsor/ultimate-42.mp3"
+    },
+    {
+      "id": 43,
+      "name": "Orion",
+      "ultimate": "Astral Divide",
+      "line": "I divide the heavens.",
+      "portrait": "assets/sponsor/portrait-43.webp",
+      "voice": "assets/sponsor/ultimate-43.mp3"
+    },
+    {
+      "id": 44,
+      "name": "Vex",
+      "ultimate": "Rose Reversal",
+      "line": "Your strength is your weakness.",
+      "portrait": "assets/sponsor/portrait-44.webp",
+      "voice": "assets/sponsor/ultimate-44.mp3"
+    }
+  ],
+  "narrator": {
+    "boss5": "The guardian awaits. Prove your strength.",
+    "boss10": "Nine floors have fallen. Beyond this gate, even legends perish.",
+    "victory": "The Tower has witnessed your strength."
+  },
+  "effects": {
+    "light": "Short sharp sword impact, dry arcade fighting game sound",
+    "heavy": "Deep armored impact and short metallic crunch",
+    "shield": "Bright metallic shield parry, short clean impact",
+    "ultimate": "Cinematic rising magical energy and powerful impact, two seconds"
+  },
+  "adventureAudio": {
+    "click": "assets/sponsor/click.mp3",
+    "menu": "assets/sponsor/menu.mp3",
+    "level": "assets/sponsor/level.mp3",
+    "quest": "assets/sponsor/quest.mp3",
+    "step": "assets/sponsor/step.mp3",
+    "slam": "assets/sponsor/slam.mp3",
+    "warning": "assets/sponsor/warning.mp3",
+    "night": "assets/sponsor/night.mp3"
+  }
+}

@@ -1,0 +1,225 @@
+New assets generated with the built-in image generation tool.
+assets/haven-village.webp: original anime RPG environment, Haven Village,
+fixed three-quarter overhead perspective, wide open stone-and-dirt
+plaza, medieval timber houses, well, shrine gate, gardens and warm sunlight,
+no people/UI/text. 
+assets/haven-arena.webp: side-view shrine courtyard fighting stage,
+uninterrupted flat stone floor, anime fantasy forest, wardstones,
+shrine arch, mountain background, no people/UI/text.
+assets/haven-elder.png: transparent full-body original elderly fantasy
+village sage, silver hair, cream and sage-green robes, wooden staff,
+three-quarter view, inked cel shading, no cast shadow.
+assets/haven-npc-guild.png, haven-npc-smith.png, haven-npc-inn.png,
+haven-npc-guard.png: original four-character transparent anime NPC sprite
+atlas (guild registrar in navy cloak, stocky smith with apron and hammer,
+innkeeper in burgundy and ivory dress, guard in green tunic and armor),
+cropped into four individual transparent character sprites.
+assets/haven-dojo-arena.webp: original anime side-view fighting arena,
+sunlit village training courtyard, wooden dojo and practice dummies,
+autumn leaves, open flat lower fighting floor, no people/UI/text.
+
+========================================================================
+PHASE 1 SCROLLING WORLD — IMPLEMENTED / ART PRODUCTION PLAN
+========================================================================
+Haven world = 3840×2160, 3×3 final tiles, 1280×720 each.
+World origin northwest; tile origin = (column*1280, row*720).
+
+                        WEST              CENTER             EAST
+ NORTH y=0          [0,0 upper lane] [1,0 terrace]    [2,0 shrine ridge]
+ MID y=720         [0,1 market lane][1,1 old plaza]  [2,1 east road]
+ SOUTH y=1440      [0,2 cottages]   [1,2 gardens]    [2,2 forest verge]
+
+Filename: assets/areas/haven/base-r{row}-c{col}.webp (1280×720).
+Existing haven-village.webp is drawn as center tile r1-c1 at 1280×720. Keep existing artwork/layout. Use alpha where distant
+scenery/sky needs to show through; the existing center is opaque.
+
+Overlap: generate at 1408×848, including 64px apron on all four sides.
+Supply neighboring finished tile edge strips as reference (matching
+64px in the neighboring interior), then trim 64px each edge to yield
+1280×720. Match camera, path widths, elevation, roof profiles, lighting
+and scale. QA neighboring edges side by side at 100%; don't invent
+gaps or change vertical perspective. User generates the final art.
+
+Shared ready-to-paste base prompt:
+"Original anime RPG environment, wide three-quarter overhead view of
+medieval timber-house village, warm sunlight from upper left with
+soft shadows lower right, original hand-painted cel-shaded style
+matching Haven reference. Same camera and scale. Seamlessly continue
+specified neighboring path/architecture edges. No people, no UI,
+no text, no watermark. Compose at 1408×848, with 64px matching apron
+around the final 1280×720 tile."
+Append per-tile suffix:
+- base-r0-c0.webp: Upper western stone lane, terrace steps, timber
+  homes and gardens. Connect market lane south and upper terrace east.
+- base-r0-c1.webp: Northern lodging garden, accessible stone lanes and terraces. The existing painted upper terrace is a separate area entered via the center plaza stairs; do not duplicate that building layout. Upper lane west, shrine ridge east.
+- base-r0-c2.webp: Ridge garden and shrine approach. Terrace west,
+  torii path south, reachable eastern road.
+- base-r1-c0.webp: Market extension, timber stalls, open pedestrian
+  path behind tree and fence. Match old plaza east, upper lane north,
+  cottages south.
+- base-r1-c1.webp: EXISTING haven-village.webp, no new generation.
+  Exact banner hall, well, inn, market, cherry tree, torii preserved.
+- base-r1-c2.webp: East road from torii, gate approach, stone walls,
+  woodland fringe. Connect plaza west, shrine ridge north, verge south.
+- base-r2-c0.webp: Southwest cottage lane, inn-side access, lanterns,
+  fence and flowering bushes. Market north, gardens east.
+- base-r2-c1.webp: Southern garden courtyard, pathways from lower
+  plaza, cottage lane west and forest verge east.
+- base-r2-c2.webp: South/east woodland verge, homes and gate road.
+  East road north, garden west.
+
+Additional layers:
+- assets/areas/haven/far.webp, 3840×2160. Prompt: "Distant mountain,
+  treetop and soft sky panorama, original anime fantasy painting
+  matching Haven, warm upper-left sunlight, low contrast, no people,
+  UI or text." Proposed 0.4× parallax; shows where base is transparent.
+- assets/areas/haven/fg-r{row}-c{col}.png, 1280×720 each, transparent.
+  Isolate tree canopy, roof edges, well roof, fences, terrace rails
+  from corresponding base pixels. Keep exact positions; no changes
+  to silhouettes or scale. Prompt per cutout: "Isolate only the
+  supplied tile's specified foreground structure with exact pixel
+  placement preserved, transparent everywhere else, no new scenery."
+  Author depth bounds in area data after art arrives.
+- assets/areas/haven/area-walkmask.png, EXACT 3840×2160 lossless grayscale.
+  Technical art, not AI painting: 255 walkable, 0 blocked, optional
+  128 slow stairs/grass. Use exact pixel coordinates; no antialiasing.
+  Solid black for roof/wall/obstacle bases; white/grey for accessible
+  roads, stairs and service approach paths.
+- assets/areas/haven/ambient-villagers.png, optional 2048×1024 transparent
+  atlas. Prompt: "4–6 original everyday fantasy anime villagers,
+  separate full-body sprites, matching Haven scale/style, common foot
+  baseline, no overlap, no floor or text." Later direction-specific
+  walk cycles aligned to same footpoint.
+
+Phase 5 future arena slots: original Frontier, Forest and boss plates.
+1920×1080, side-view flat battle floor with foot line at 77% height,
+matching original anime fantasy style, no characters/UI/text. Keep
+existing shrine and dojo art. Detailed prompts by arena in Phase 5.
+Optional audio paths remain in assets/sponsor/manifest.json.
+
+
+PHASE 1 SHIPPED ART AND REGISTRATION
+- Center uses assets/haven-village.webp, no new generation.
+- Terrace uses assets/areas/terrace/base-r0-c0.webp at 1280×720.
+  Original supplied/generated terrace painting, no new generation.
+  Future revision prompt: “Original anime medieval village upper
+  terrace, broad stone courtyard and timber guild workshops, forge
+  porch left, training building right, central notice board, clearly
+  reachable descending stairs at bottom center. Match Haven reference
+  camera and lighting, no people, text or UI.” 
+- Eight exterior base tile slots are missing on purpose. Add the named
+  WebP files to assets/areas/haven/ and reload; otherwise labeled grids
+  appear automatically. Their temporary paths are not final art masks.
+- Existing foreground alpha cutouts: fg-well.png, fg-left-tree.png,
+  fg-garden-fence.png, fg-south-fence.png, fg-southeast-roof.png,
+  fg-inn-roof.png (Haven); fg-left-rail.png, fg-right-rail.png (terrace).
+  These are tightly cropped; world-config.js registers the crop's
+  origin from the authored polygon. No need to regenerate them now.
+- Shipped masks: Haven 3840×2160, terrace 1280×720. Rebuild with
+  python tools/build_world_assets.py after editing world-config.js.
+- Shipped villagers: haven-ambient-{flower,courier,farmer,herbalist,scholar}.png.
+  No additional villager art needed to test this phase.
+
+SEAM GUIDE (coordinates in 1280×720 tile local pixels)
+Outer placeholders: horizontal crossing y=340..450, vertical crossings
+x=220..330 and x=590..690. Center west joins at y=350..388; center east
+at y=380..422; center south at x=226..281. The center north edge does
+not have a walk-through seam; upper terrace uses stairs as an area link.
+For final art, redraw the mask and foreground registration to match
+actual walkable surfaces, including matching boundary openings.
+
+
+PHASE 2 INTERFACE — NO REQUIRED NEW ART
+Existing fighter portraits and original Rowan sprite reused for HUD.
+Minimap uses drawn walk regions, camera box and original color markers.
+Progress bars, menus, labels and log use offline HTML/CSS/canvas;
+no proprietary UI assets or external fonts. Eight exterior Haven
+tile paintings listed above are still pending. No new audio required
+for Phase 2; future sound/cinematic and floor assets remain deferred.
+
+
+RELEASE — REMAINING ART (original assets only)
+All existing Haven/terrace assets remain. Eight exterior Haven tiles
+remain the earlier named grid slots. Additionally generate:
+- assets/areas/outskirts/base-r0-c0.webp — 1280×720 final.
+  "Original overhead three-quarter anime RPG outer ward, sunlit
+  grassy stone trail, roots at (465,270), fallen log at (760,425),
+  broad open clearings at (345,390), (670,235), (1050,360),
+  return trail at (125,360); no people, text or UI; match Haven."
+- assets/areas/forest/base-r0-c0.webp — 1280×720 final.
+  "Original overhead three-quarter anime fantasy forest, soft green
+  filtered light, walkable east-west trail y=185..575, northern
+  clearing x=410..850, roots at (465,270), fallen log at (760,425),
+  four open encounter clearings (330,320), (655,230), (870,355),
+  (1080,320). Return crystal approach (125,360), no people or UI."
+  Both masks already shipped; re-author against final painting.
+- assets/areas/outskirts/ and assets/areas/forest/ foreground alpha
+  PNGs: optional original exact-placement cutouts after final art.
+- assets/arenas/forest.webp — 1920×1080 original side-on anime
+  combat clearing, level stone/earth floor foot line 77%, distant
+  forest canopy, mist, soft green light, no people/text/UI.
+- assets/arenas/heartwood.webp — 1920×1080 original side-on boss
+  arena before giant luminous tree, broken soulglass stones, level
+  root-framed floor foot line 77%, violet-gold mist, no people/UI.
+- assets/arenas/warden.webp — 1920×1080 original side-on ward seal
+  arena, round stone sanctuary and lanterns, same floor foot line,
+  no characters/text/UI. Existing shrine used until supplied.
+Use exact filenames. When absent, forest/heartwood use separate
+original Tower placeholder backgrounds, Warden uses Haven shrine.
+No new sprite IDs required; existing monster IDs and portraits reused.
+
+OPTIONAL LOCAL AUDIO — assets/sponsor/:
+click.mp3 — clean short wooden/soft glass UI click (0.12s)
+menu.mp3 — airy two-note UI chime (0.4s)
+level.mp3 — rising original bright chime (0.8s)
+quest.mp3 — short warm resolved chord (0.7s)
+step.mp3 — soft stone footstep (0.2s)
+slam.mp3 — original deep round announcement impact (0.6s)
+warning.mp3 — soft dark guardian warning (1s)
+night.mp3 — short gentle evening ambience motif (2s)
+Existing optional ultimate-{fighter ID}.mp3 and light/heavy/victory
+paths remain supported; see manifest.json for full fighter voice list.
+No copyrighted voice, sound, music or UI references. MP3 is optional;
+all events already have local synth fallback. No API calls.
+
+
+WORLD EXPLORATION UPDATE — COMPLETED BASE ART
+This section supersedes earlier placeholder descriptions.
+Original painted environments generated using the existing SOULBREAK
+village as a visual style reference (not any anime franchise artwork).
+
+HAVEN: One original wide overhead fantasy village atlas, warm upper-left
+sunlight, stone dirt trails, medieval timber cottages with blue roofs,
+cherry trees, green orchards, winding road, river and stone bridge,
+market, fenced herb gardens and wood mill. Detailed painted cel-shaded
+fantasy RPG terrain, coherent scale, no characters, no labels, no UI.
+Generated atlas 1672×941, resized to 3840×2160. Slice into exact
+1280×720 non-overlapping chunks:
+   r0-c0 | r0-c1 | r0-c2
+   r1-c0 | plaza | r1-c2
+   r2-c0 | r2-c1 | r2-c2
+Eight chunks: assets/areas/haven/base-r{row}-c{col}.webp.
+Middle retains assets/haven-village.webp. Its edge joins are provisional;
+for replacement art generate the full atlas at native resolution with
+the plaza as a locked reference, or 128-pixel overlap with adjacent
+tiles, match geometry/lighting, then crop to exact 1280×720 chunks.
+OUTER WARD (assets/areas/outskirts/base-r0-c0.webp, 1280×720):
+Original sunlit anime RPG meadow and broken stone ward ruins; broad
+walkable dirt clearing, old stone steps to upper-right passage,
+grass and trees outside the path, no characters, signage or UI.
+FOREST (assets/areas/forest/base-r0-c0.webp, 1280×720):
+Original anime fantasy woodland, quiet green canopy, ancient tree arch,
+broad open path and clearing with stone fragments and moss, far forest
+passage, atmospheric filtered light, no people, UI, text or logos.
+Both tiles supplied. Masks regenerated from authored routes.
+Remaining optional work: outer district/ward/forest foreground alpha
+cutouts (registered against the final base art), dedicated boss arena
+art and optional audio listed above; no exploration tile is missing.
+
+SEAMLESS MAP UPDATE (supersedes older atlas middle-tile instructions)
+All nine Haven base-r{r}-c{c}.webp tiles now come from the same full
+3840x2160 resized painting, including r1-c1. Store exact 1280x720
+lossless WebP crops; no art overlap or separate central insert.
+Five foreground masks are registered to the new atlas; old plaza
+art/cutouts remain in assets for compatibility, but are not drawn.
+Rebuild walk masks/cutouts with tools/build_world_assets.py.

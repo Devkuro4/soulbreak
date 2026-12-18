@@ -1,0 +1,9 @@
+const assert=require('node:assert/strict'),{harness,old}=require('./phase0.cjs'),cfg=require('../world-config.js');
+const h=harness({...old,animeAdventure:{...old.animeAdventure,cleared:['slime','scout'],tonics:1}}),t=h.env.auditTest;h.run('adventure();auditTest.visit("guardian")');const before=[t.hero.x,t.hero.y];h.el('awConfirm').onclick();h.flush();
+assert.equal(t.arenaRun.stage,'versus');assert.equal(h.env.SOULBREAK_HOOKS.holdSimulation(h.env.performance.now()),true);h.event('keydown','Enter');assert.equal(t.arenaRun.stage,'live');assert.equal(h.env.SOULBREAK_HOOKS.holdSimulation(h.env.performance.now()),false);const gold=h.run('save.credits'),ore=t.a.ore;
+h.run('b.hp=0;resolveBattle()');assert.equal(t.arenaRun.wins[0],1);assert.equal(t.arenaRun.round,2);assert.equal(h.run('mode'),'fight');assert.equal(h.run('save.credits'),gold);assert.equal(t.a.tonics,0);
+h.event('keydown','Enter');h.run('b.hp=0;resolveBattle()');assert.equal(t.arenaRun.stage,'finisher');assert.equal(t.arenaRun.wins[0],2);assert.equal(h.run('save.credits'),gold+75+cfg.cinema.bonusCredits);assert.equal(t.a.ore,ore+3+cfg.cinema.bonusOre);
+h.run('resolveBattle()');assert.equal(h.run('save.credits'),gold+75+cfg.cinema.bonusCredits);h.event('keydown','Enter');assert.equal(t.arenaRun.stage,'result');h.run('advanceBattle()');h.flush();assert.deepEqual([t.hero.x,t.hero.y],before);
+for(const [x,y] of [[0,0],[640,640],[5,630],[300,340]]){const c=t.arenaCamera({x},{x:y},1.18);assert(c.x>=0&&c.x+640/c.zoom<=640+1e-6);assert(c.y>=0&&c.y+360/c.zoom<=360+1e-6)}
+t.a.worldPrefs.reduceMotion=true;assert.equal(t.arenaCamera({x:300},{x:340},1.18).zoom,1);
+console.log('PASS Phase 5: skippable versus, simulation freeze, boss two round wins, single reward/bonus, tonic once, finisher/result, exact return and clamped arena zoom.');

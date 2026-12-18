@@ -1,0 +1,75 @@
+BASELINE PHASE 2
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+
+AFTER PHASE 3
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+
+AFTER PHASE 4
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+PASS Phase 4: accepted attack skill proficiency, cooldown with base strike retained, one-use parry bonus, normal defeat without gold loss, opt-in capped Hardcore loss.
+
+AFTER PHASE 5
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+PASS Phase 4: accepted attack skill proficiency, cooldown with base strike retained, one-use parry bonus, normal defeat without gold loss, opt-in capped Hardcore loss.
+PASS Phase 5: skippable versus, simulation freeze, boss two round wins, single reward/bonus, tonic once, finisher/result, exact return and clamped arena zoom.
+
+AFTER PHASE 6
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+PASS Phase 4: accepted attack skill proficiency, cooldown with base strike retained, one-use parry bonus, normal defeat without gold loss, opt-in capped Hardcore loss.
+PASS Phase 5: skippable versus, simulation freeze, boss two round wins, single reward/bonus, tonic once, finisher/result, exact return and clamped arena zoom.
+PASS Phase 6: volume/mute persistence, muted cue suppression and optional local MP3 path/volume.
+
+AFTER PHASE 7
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+PASS Phase 4: accepted attack skill proficiency, cooldown with base strike retained, one-use parry bonus, normal defeat without gold loss, opt-in capped Hardcore loss.
+PASS Phase 5: skippable versus, simulation freeze, boss two round wins, single reward/bonus, tonic once, finisher/result, exact return and clamped arena zoom.
+PASS Phase 6: volume/mute persistence, muted cue suppression and optional local MP3 path/volume.
+PASS Phase 7: original PNG byte-identical external assets and local base64 fallback, compact HTML, named hooks and engine accessors; legacy mode launch remains intact.
+
+FINAL AFTER DOCUMENTATION/OPTIONAL ARENA SLOTS
+PASS: engine + map, movement and bounds, NPC dialogue, quest accept/claim and idempotence, ore/gear, daily ration, guide, training, arena gating/transition, gear/guide battle stats, victory/defeat/return position, vigor recovery, consumables, shrine awakening, frontier, shop hours, persisted progress.
+PASS Phase 0 lifecycle: 20 village/arena returns, repeated advance ignored, repeated retry key suppressed, listener count unchanged, mock timers drained.
+PASS Phase 0: fresh/v1/corrupt migration + unknown fields; recovery backup and blocked storage; focused Cancel/Enter and repeat; stale transition cancellation; visibility, keyboard, gamepad, touch release; original battle launch modes; invalid Tower snapshot retained.
+PASS Phase 1 daily rewards: well and cherry tree once per simulated day; midpoint dawn and dusk tint.
+PASS Phase 1: all area entities reachable on fallback and shipped PNG masks; obstacle/slow/bounds samples; camera clamps and scaled/letterboxed coordinate round trips; scrolled click walking; invalid border recovery; 20 exits with saved positions, loop guard and bounded resource entries; migration idempotence.
+PASS Phase 2: projected HP/soul match real arena, companion panel, four name-tag categories, minimap bounds, seven menu tabs and keyboard close/release, Items action, Map/Quests/Equipment, persisted accessibility/opacity settings, bounded expiring optional system log and v2 migration.
+PASS Phase 3: safe town, floor locks, four forest encounters and boss gate, teleport/save location, floor clear persistence, bounded bounty payout.
+PASS Phase 4: accepted attack skill proficiency, cooldown with base strike retained, one-use parry bonus, normal defeat without gold loss, opt-in capped Hardcore loss.
+PASS Phase 5: skippable versus, simulation freeze, boss two round wins, single reward/bonus, tonic once, finisher/result, exact return and clamped arena zoom.
+PASS Phase 6: volume/mute persistence, muted cue suppression and optional local MP3 path/volume.
+PASS Phase 7: original PNG byte-identical external assets and local base64 fallback, compact HTML, named hooks and engine accessors; legacy mode launch remains intact.
